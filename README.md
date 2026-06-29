@@ -58,15 +58,15 @@ The project combines embedded systems, IoT technologies, and cloud connectivity 
 ## System Architecture
 
 Vehicle Sensors
-↓
-ESP32
-↓
+     ↓
+   ESP32
+     ↓
 Data Processing
-↓
+     ↓
 Wi-Fi Communication
-↓
+     ↓
 Cloud Database
-↓
+     ↓
 Dashboard / Monitoring
 
 ---
