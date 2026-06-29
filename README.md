@@ -105,9 +105,11 @@ Dashboard / Monitoring
 
 ---
 
-## Team Size
+## Team Members
 
-3 Members
+Mokshagna Sai V &
+Manideep Reddy Vangala &
+Girish Vundekari
 
 ---
 
