@@ -105,14 +105,6 @@ Dashboard / Monitoring
 
 ---
 
-## Team Members
-
-Mokshagna Sai V &
-Manideep Reddy Vangala &
-Girish Vundekari
-
----
-
 ## License
 
-This project is developed for educational purposes.
+This project is developed by Mokshagna Sai V for educational purposes.
